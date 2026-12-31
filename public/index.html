@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef1e7">
+  <meta name="description" content="Split a restaurant bill in Indonesian rupiah. Share a link and let friends claim what they ate.">
+  <title>Patungan · Split the bill</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> patungan<span class="brand-dot">.</span></a>
+      <div class="top-actions"><span class="currency">IDR · Rupiah</span><a class="button secondary small" id="new-link" href="/" hidden>New bill</a></div>
+    </div>
+  </header>
+  <main id="app" class="page" aria-busy="true"><p role="status">Loading…</p></main>
+  <div id="notice" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <form method="dialog">
+      <h2 id="share-title">Copy and share</h2>
+      <textarea id="share-text" rows="5" readonly aria-label="Text to copy"></textarea>
+      <button class="button primary" value="close">Done</button>
+    </form>
+  </dialog>
+</body>
+</html>
